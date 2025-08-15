@@ -1,0 +1,372 @@
+*{
+padding: 0;
+margin: 0;
+list-style: none;
+text-decoration: none;
+
+}
+
+
+.Part-One{
+    background-color: #fdf4f4;
+    display: block;
+    display: flex;
+align-items: center;
+padding:30px;
+}
+
+.Part-One{
+border: black 1px solid;
+
+}
+.Part-One ul a{
+padding: 20px;
+text-transform: capitalize;
+color: rgb(0, 0, 0);
+}
+
+.Part-One a:hover{
+color: blue;
+transition: 0.55s;
+
+}
+
+
+.Phone{
+    display: flex;
+margin-left: 400px;
+ 
+}
+.Phone a {
+   
+display: block;
+ padding: 0 30px;
+
+}
+.Part-Two{
+margin:30px 0 0 30px ;
+display: flex;
+align-items: center;
+}
+
+.paragraph{
+margin-left: 160px;
+display: flex;
+
+text-align: center;
+
+}
+
+.paragraph a{
+color: black;
+display: block;
+padding: 30px;
+text-transform: uppercase;
+
+}
+.paragraph a:hover{
+    color: blue;
+transition: 0.55s;
+
+}
+.Part-Two button{
+text-align: center;
+outline: none;
+align-items: center;
+height: 60px;
+border-radius: 15px;
+background-color: blue;
+text-transform: capitalize;
+font-size: 20px;
+border: none;
+color: white;
+width: 200px;
+cursor: pointer;
+
+
+
+}
+
+.part-Three{
+    margin-top:30px ;
+background-image: url(img/دبلوم-ادارة-المستشفيات-1.jpg);
+background-position: center;
+background-repeat:no-repeat ;
+background-size: 100% 100%;
+height: 600px;
+}
+.span{
+color: blue;
+
+
+}
+.title-background-1{
+
+padding: 102px 0 0 86px;
+
+
+}
+
+.button a{
+padding: 5px;
+display:inline-block;
+color: white;
+background-color: blue;
+margin:30px 0 0 90px  ;
+border-radius: 10px;
+font-size: 20px;
+}
+.button .a{
+
+    background-color: black;
+}
+.button a:hover{
+color: blue;
+    background-color: rgb(57, 30, 50);
+
+
+}
+
+
+.title-background-2{
+ margin-top:30px ;
+display: flex;
+overflow: hidden;
+position: relative;
+ min-height: 20px;
+padding: 30px;
+color: white;
+gap: 20px;
+
+}
+.title-background-2 div{
+    background-color: blue;
+    padding: 15px;
+    height: 200px;
+    box-shadow: 11px 0 22px 12px rgb(221, 14, 169);
+}
+.title-background-2 a{
+    display: block;
+    margin-top: 15px;
+color: white;
+
+}
+.title-background-2 a:hover{
+
+    color: rgb(204, 29, 29);
+}
+
+
+.title-background-2 p {
+    padding: 6px;
+}
+.Part-Four {
+margin-top:50px ;
+
+}
+
+.card-titelei-img{
+
+    text-align: center;
+    line-height: 40px;
+    margin-bottom:20px ;
+
+}
+
+.Part-Four-font i::before{
+font-size: 100px;
+width: 20px;
+display: block;
+}
+.card-img {
+display: flex;
+justify-content: space-between;
+margin: 100px;
+gap: 40px;
+
+}
+.card-img img {
+height: 60px;
+width: 60px;
+border-radius: 30px;
+
+}
+.card-img div{
+padding: 76px;
+}
+.card-img img:hover{
+background-color: blue;
+padding: 5px;
+}
+
+.Part-Five h3 , .Part-Five  p{
+margin: 10px 0 0 60px;
+padding: 10px;
+height: 60px;
+width: 330px;
+
+}
+.Part-Five-font {
+   
+display: flex;
+
+height: 300px;
+
+}
+.Part-Five-font i{
+background-color: blue;
+color: white;
+}
+ .video video{
+  position: relative;
+left: 450px;
+bottom: 260px;
+}
+
+.Part-six{
+background-image: url(img/blog1.jpg);
+height: 400px;
+background-size: 100% 100%;
+
+}
+.title-part-six{
+
+text-align: center;
+padding-top: 70px;
+color: blue;
+
+}
+.title-part-six h2{
+    font-size: 30px;
+}
+
+.title-part-six p{
+    margin-top: 20px;
+}
+.button-Part-six{
+margin-top: 30px;
+gap: 0  30px;
+text-align: center;
+padding: 29px;
+
+
+}
+.button-Part-six button{
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+margin: 20px;
+    padding: 10px 10px;
+    color: white;
+    background-color: blue;
+}
+
+.card-titelei-part-six{
+  
+margin-top: 60px;
+    text-align: center;
+    line-height: 40px;
+    margin-bottom:60px ;
+}
+
+.card-img-Part-seven .img-card{
+display: flex;
+justify-content: space-evenly;
+margin-bottom: 60px;
+gap: 20px;
+}
+.card-img-Part-seven .img-card img{
+height: 200px;
+}
+
+.Part-eight{
+    height: 700px;
+    background-color: rgba(0, 0, 0, 0.048);
+    margin-top: 60px;
+    text-align: center;
+    line-height: 40px;
+    margin-bottom:60px ;
+}
+.Part-eight .title{
+padding: 40px 0;
+}
+.Part-eight .content ul {
+display: flex;
+justify-content: space-around;
+
+}
+.Part-eight .content ul li i{
+font-size: 50px;
+color: blue;
+}
+/* ميديا كويري للموبايل */
+@media (max-width: 768px) {
+  .Part-One {
+    flex-direction: column;
+    text-align: center;
+    padding: 10px;
+  }
+  .Part-One ul a {
+    padding: 10px;
+    display: block;
+  }
+  .Phone {
+    margin-left: 0;
+    flex-direction: column;
+    gap: 5px;
+  }
+  .Part-Two {
+    flex-direction: column;
+    margin: 10px;
+    gap: 15px;
+  }
+  .paragraph {
+    margin-left: 0;
+    flex-direction: column;
+  }
+  .paragraph a {
+    padding: 10px;
+  }
+  .part-Three {
+    height: auto;
+    background-size: cover;
+    padding: 20px;
+  }
+  .title-background-1 {
+    padding: 20px;
+  }
+  .title-background-2 {
+    flex-direction: column;
+    padding: 15px;
+  }
+  .card-img {
+    flex-direction: column;
+    margin: 20px;
+    padding: 0;
+  }
+  .card-img div {
+    padding: 20px;
+  }
+  .Part-Five h3, .Part-Five p {
+    width: auto;
+    height: auto;
+    margin-left: 0;
+  }
+  .Part-Five-font {
+    flex-direction: column;
+    height: auto;
+  }
+  .video video {
+    position: static;
+    width: 100%;
+    height: auto;
+  }
+  .card-img-Part-seven .img-card {
+    flex-direction: column;
+    align-items: center;
+  }
+  .Part-eight .content ul {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
